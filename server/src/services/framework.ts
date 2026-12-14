@@ -59,6 +59,7 @@ export const FRAMEWORK_CATEGORIES: FrameworkCategory[] = [
       { id: 'sherlock', name: 'Sherlock (in-app)', description: 'Username enumeration via server (CLI or Node fallback).', url: '/api/scan/sherlock', flag: 'tool', opsec: 'active', providerId: 'sherlock' },
       { id: 'whatsmyname', name: 'WhatsMyName', description: 'Username presence checks across many sites.', url: 'https://whatsmyname.app/', urlTemplate: 'https://whatsmyname.app/?q={q}', flag: 'free', opsec: 'active' },
       { id: 'namechk', name: 'Namechk', description: 'Username availability across social networks.', url: 'https://namechk.com/', flag: 'freemium', opsec: 'active' },
+      { id: 'usersearch', name: 'UserSearch', description: 'Username, email and phone research with public and integrated premium data. Some username searches need no account; full access requires an account and premium data is paid.', url: 'https://usersearch.com/', flag: 'freemium', opsec: 'unknown' },
     ],
   },
   {
